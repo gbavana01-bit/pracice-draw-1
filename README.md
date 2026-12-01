@@ -33,5 +33,7 @@ To develop a 3D mechanical component from a 2D engineering drawing by understand
 - Improving CAD design skills
 
 ##  Project Preview
+<img width="802" height="546" alt="Screenshot 2026-11-21 170053" src="https://github.com/user-attachments/assets/fc8f2569-0932-4f6c-991f-b5d00c809ef3" />
+
 
 
